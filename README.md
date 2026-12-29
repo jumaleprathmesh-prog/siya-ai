@@ -34,4 +34,4 @@
 - Gemini Interactions REST API (`POST https://generativelanguage.googleapis.com/v1/interactions`) via OkHttp `4.12.0`
 - Android `SpeechRecognizer` & `TextToSpeech`
 - Android Keystore (`AES/GCM/NoPadding`) + Atomic JSON local persistence
-- JUnit unit tests: `./gradlew testDebugUnitTest`
+- JUnit unit tests: `./gradlew testDebugUnitTest`. 
