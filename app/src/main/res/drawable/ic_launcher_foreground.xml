@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66A78BFA"
+        android:fillColor="#00000000" />
+    <!-- Glowing orb -->
+    <path android:pathData="M54,32 A22,22 0 1,0 54,76 A22,22 0 1,0 54,32 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="34"
+                android:startY="32"
+                android:endX="74"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0" android:color="#8B5CF6" />
+                <item android:offset="0.55" android:color="#EC4899" />
+                <item android:offset="1" android:color="#22D3EE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Four-point AI star sparkle -->
+    <path
+        android:pathData="M54,38 L57.5,50.5 L70,54 L57.5,57.5 L54,70 L50.5,57.5 L38,54 L50.5,50.5 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Tiny satellite dot -->
+    <path
+        android:pathData="M73,35 A3,3 0 1,0 73,41 A3,3 0 1,0 73,35 Z"
+        android:fillColor="#67E8F9" />
+</vector>
